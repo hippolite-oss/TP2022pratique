@@ -15,7 +15,10 @@ $categories = mysqli_query($connexion, "SELECT * FROM categorie ORDER BY nomCate
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ajouter une oeuvre</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 
 <body>
@@ -30,17 +33,17 @@ $categories = mysqli_query($connexion, "SELECT * FROM categorie ORDER BY nomCate
                         <form method="POST" action="ajouter.php">
                             <div class="mb-3">
                                 <label for="oeuvre" class="form-label">Oeuvre :</label>
-                                <input type="text" class="form-control" id="oeuvre" name="oeuvre" required>
+                                <input type="text" class="form-control" id="oeuvre" name="oeuvre" >
                             </div>
 
                             <div class="mb-3">
                                 <label for="auteur" class="form-label">Auteur :</label>
-                                <input type="text" class="form-control" id="auteur" name="auteur" required>
+                                <input type="text" class="form-control" id="auteur" name="auteur" >
                             </div>
 
                             <div class="mb-3">
                                 <label for="annee" class="form-label">Année :</label>
-                                <input type="number" class="form-control" id="annee" name="annee" required>
+                                <input type="number" class="form-control" id="annee" name="annee" >
                             </div>
 
                             <div class="mb-3">
@@ -78,11 +81,15 @@ $categories = mysqli_query($connexion, "SELECT * FROM categorie ORDER BY nomCate
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
 
 
 
-
+<!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript pour confirmation de suppression -->
+    <script>
 
 </body>
 
